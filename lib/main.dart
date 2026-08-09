@@ -3,7 +3,7 @@
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 
-const String firebaseDatabaseUrl = 'https://<YOUR_FIREBASE_PROJECT>.firebaseio.com';
+const String firebaseDatabaseUrl = 'https://mod16-e396a.firebasedatabase.app';
 const String firebaseMatchPath = '/matches/ban-vs-eng-t20.json';
 
 void main() {
